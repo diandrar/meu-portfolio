@@ -1,0 +1,35 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Corpo */
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Menu */
+.menu {
+  background-color: rgb(176, 31, 243);
+  padding: 15px;
+  text-align: center;
+}
+
+.menu a {
+  color: rgb(176, 31, 243);
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu a:hover {
+  color: #00c3ff;
+}
+
+/* Conteúdo */
+main {
+  padding: 40px;
+  text-align: center;
+}
